@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="410" viewBox="0 0 680 410" role="img" aria-labelledby="title desc">
+<title id="title">What remains after a misprediction?</title>
+<desc id="desc">The processor discards wrong-path changes to architectural state. Changes to microarchitectural state can persist.</desc>
+<rect x="0.5" y="0.5" width="679" height="409" rx="22" fill="#0b1220" stroke="#2a425a" stroke-width="1"/>
+<text x="30" y="42" font-family="Consolas, 'Liberation Mono', monospace" fill="#7dd3fc" font-size="18" font-weight="700" text-anchor="start" letter-spacing="1.2">MICROARCHITECTURE</text>
+<text x="30" y="84" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#eff6ff" font-size="34" font-weight="730" text-anchor="start" letter-spacing="-0.5">What remains after a misprediction?</text>
+<text x="30" y="115" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#bdccde" font-size="20" font-weight="500" text-anchor="start" letter-spacing="0">Conceptual view of a squashed speculative path</text>
+<rect x="30" y="141" width="620" height="56" rx="10" fill="#163c54" stroke="#2a425a" stroke-width="1"/>
+<text x="340" y="176" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#7dd3fc" font-size="23" font-weight="700" text-anchor="middle" letter-spacing="0">Wrong-path instructions are squashed</text>
+<path d="M340 197V222H179V251 M340 222H501V251" fill="none" stroke="#71c7ed" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="340" cy="222" r="4" fill="#71c7ed" stroke="none" stroke-width="1"/>
+<rect x="30" y="251" width="298" height="128" rx="13" fill="#111f32" stroke="#2a425a" stroke-width="1"/>
+<text x="47" y="286" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#eff6ff" font-size="22" font-weight="710" text-anchor="start" letter-spacing="0">Architectural state</text>
+<text x="47" y="323" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#bdccde" font-size="21" font-weight="500" text-anchor="start" letter-spacing="0">Wrong-path changes</text>
+<text x="47" y="351" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#bdccde" font-size="21" font-weight="500" text-anchor="start" letter-spacing="0">are discarded.</text>
+<rect x="352" y="251" width="298" height="128" rx="13" fill="#111f32" stroke="#2a425a" stroke-width="1"/>
+<text x="369" y="286" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#eff6ff" font-size="22" font-weight="710" text-anchor="start" letter-spacing="0">Microarchitectural state</text>
+<text x="369" y="323" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#bdccde" font-size="21" font-weight="500" text-anchor="start" letter-spacing="0">Changes to the cache</text>
+<text x="369" y="351" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#bdccde" font-size="21" font-weight="500" text-anchor="start" letter-spacing="0">can persist.</text>
+
+</svg>

@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
 <title id="title">Spectre &amp; Cache Side Channels</title>
 <desc id="desc">Bachelor research by Zyad Tajeddine at the VCA Lab, EPFL, supervised by Prof. Thomas Bourgeat.</desc>
-<rect x="0.5" y="0.5" width="1199" height="329" rx="22" fill="#f8fafc" stroke="#ccd9e7" stroke-width="1"/>
-<g transform="translate(770 45) scale(0.84)">
+<rect x="0.5" y="0.5" width="1199" height="379" rx="22" fill="#f8fafc" stroke="#ccd9e7" stroke-width="1"/>
+<g transform="translate(731 48) scale(0.97)">
 <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#d8e4ef" stroke-width="1"/></pattern></defs>
 <rect x="0" y="0" width="420" height="288" rx="18" fill="#ffffff" stroke="#ccd9e7" stroke-width="1"/>
 <rect x="1" y="1" width="418" height="286" rx="17" fill="url(#grid)" stroke="none" stroke-width="1"/>
@@ -57,6 +57,6 @@
 <text x="56" y="146" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#102138" font-size="64" font-weight="740" text-anchor="start" letter-spacing="-2">Spectre &amp; Cache</text>
 <text x="56" y="217" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#102138" font-size="64" font-weight="740" text-anchor="start" letter-spacing="-2">Side Channels</text>
 <text x="56" y="262" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#3c546d" font-size="26" font-weight="550" text-anchor="start" letter-spacing="0">Bachelor research  ·  Prof. Thomas Bourgeat</text>
-<text x="56" y="302" font-family="Consolas, 'Liberation Mono', monospace" fill="#006a94" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0">x86 cache timing  /  LFENCE evaluation</text>
+<text x="56" y="302" font-family="Consolas, 'Liberation Mono', monospace" fill="#006a94" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0">Zyad Tajeddine  /  Spring 2026</text>
 
 </svg>

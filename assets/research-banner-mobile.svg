@@ -9,7 +9,7 @@
 <text x="34" y="126" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#102138" font-size="53" font-weight="740" text-anchor="start" letter-spacing="-1.2">Spectre &amp; Cache</text>
 <text x="34" y="185" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#102138" font-size="53" font-weight="740" text-anchor="start" letter-spacing="-1.2">Side Channels</text>
 <text x="34" y="231" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#3c546d" font-size="24" font-weight="550" text-anchor="start" letter-spacing="0">Bachelor research  ·  Prof. Thomas Bourgeat</text>
-<text x="34" y="270" font-family="Consolas, 'Liberation Mono', monospace" fill="#006a94" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0">x86 cache timing  /  LFENCE evaluation</text>
+<text x="34" y="270" font-family="Consolas, 'Liberation Mono', monospace" fill="#006a94" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0">Zyad Tajeddine  /  Spring 2026</text>
 <g transform="translate(34 301)">
 <rect x="0" y="0" width="532" height="136" rx="14" fill="#ffffff" stroke="#ccd9e7" stroke-width="1"/>
 <g transform="translate(163 -3) scale(0.5)">
@@ -77,7 +77,7 @@
 <text x="34" y="126" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#eff6ff" font-size="53" font-weight="740" text-anchor="start" letter-spacing="-1.2">Spectre &amp; Cache</text>
 <text x="34" y="185" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#eff6ff" font-size="53" font-weight="740" text-anchor="start" letter-spacing="-1.2">Side Channels</text>
 <text x="34" y="231" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#bdccde" font-size="24" font-weight="550" text-anchor="start" letter-spacing="0">Bachelor research  ·  Prof. Thomas Bourgeat</text>
-<text x="34" y="270" font-family="Consolas, 'Liberation Mono', monospace" fill="#7dd3fc" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0">x86 cache timing  /  LFENCE evaluation</text>
+<text x="34" y="270" font-family="Consolas, 'Liberation Mono', monospace" fill="#7dd3fc" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0">Zyad Tajeddine  /  Spring 2026</text>
 <g transform="translate(34 301)">
 <rect x="0" y="0" width="532" height="136" rx="14" fill="#111f32" stroke="#2a425a" stroke-width="1"/>
 <g transform="translate(163 -3) scale(0.5)">

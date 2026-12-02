@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="463" viewBox="0 0 680 463" role="img" aria-labelledby="title desc">
+<title id="title">LFENCE validator results</title>
+<desc id="desc">Mean correct positions out of 25, without and with LFENCE: 15.35 and 0.20 on WSL2, 4.40 and 0.25 on native Linux with mitigations disabled.</desc>
+<rect x="0.5" y="0.5" width="679" height="462" rx="22" fill="#f8fafc" stroke="#ccd9e7" stroke-width="1"/>
+<text x="30" y="42" font-family="Consolas, 'Liberation Mono', monospace" fill="#006a94" font-size="18" font-weight="700" text-anchor="start" letter-spacing="1.2">EXPERIMENTAL RESULTS</text>
+<text x="30" y="84" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#102138" font-size="34" font-weight="730" text-anchor="start" letter-spacing="-0.5">LFENCE validator results</text>
+<text x="30" y="115" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#3c546d" font-size="20" font-weight="500" text-anchor="start" letter-spacing="0">Reported mean correct positions out of 25</text>
+<path d="M176.0 166V375" fill="none" stroke="#d8e4ef" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="176.0" y="407" font-family="Consolas, 'Liberation Mono', monospace" fill="#3c546d" font-size="18" font-weight="500" text-anchor="middle" letter-spacing="0">0</text>
+<path d="M258.4 166V375" fill="none" stroke="#d8e4ef" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="258.4" y="407" font-family="Consolas, 'Liberation Mono', monospace" fill="#3c546d" font-size="18" font-weight="500" text-anchor="middle" letter-spacing="0">5</text>
+<path d="M340.8 166V375" fill="none" stroke="#d8e4ef" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340.8" y="407" font-family="Consolas, 'Liberation Mono', monospace" fill="#3c546d" font-size="18" font-weight="500" text-anchor="middle" letter-spacing="0">10</text>
+<path d="M423.2 166V375" fill="none" stroke="#d8e4ef" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="423.2" y="407" font-family="Consolas, 'Liberation Mono', monospace" fill="#3c546d" font-size="18" font-weight="500" text-anchor="middle" letter-spacing="0">15</text>
+<path d="M505.6 166V375" fill="none" stroke="#d8e4ef" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="505.6" y="407" font-family="Consolas, 'Liberation Mono', monospace" fill="#3c546d" font-size="18" font-weight="500" text-anchor="middle" letter-spacing="0">20</text>
+<path d="M588.0 166V375" fill="none" stroke="#d8e4ef" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="588.0" y="407" font-family="Consolas, 'Liberation Mono', monospace" fill="#3c546d" font-size="18" font-weight="500" text-anchor="middle" letter-spacing="0">25</text>
+<rect x="29" y="153" width="605" height="29" rx="4" fill="#f8fafc" stroke="none" stroke-width="1"/>
+<text x="30" y="174" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#102138" font-size="23" font-weight="690" text-anchor="start" letter-spacing="0">WSL2</text>
+<text x="30" y="210" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#3c546d" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0">Without LFENCE</text>
+<rect x="176" y="194" width="252.968" height="18" rx="4" fill="#607b9b" stroke="none" stroke-width="1"/>
+<text x="437.96799999999996" y="210" font-family="Consolas, 'Liberation Mono', monospace" fill="#102138" font-size="19" font-weight="710" text-anchor="start" letter-spacing="0">15.35</text>
+<text x="30" y="249" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#3c546d" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0">With LFENCE</text>
+<rect x="176" y="233" width="3.296" height="18" rx="1.6480000000000001" fill="#007ea9" stroke="none" stroke-width="1"/>
+<text x="188.296" y="249" font-family="Consolas, 'Liberation Mono', monospace" fill="#102138" font-size="19" font-weight="710" text-anchor="start" letter-spacing="0">0.20</text>
+<rect x="29" y="260" width="605" height="29" rx="4" fill="#f8fafc" stroke="none" stroke-width="1"/>
+<text x="30" y="281" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#102138" font-size="23" font-weight="690" text-anchor="start" letter-spacing="0">Native Linux · mitigations disabled</text>
+<text x="30" y="317" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#3c546d" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0">Without LFENCE</text>
+<rect x="176" y="301" width="72.512" height="18" rx="4" fill="#607b9b" stroke="none" stroke-width="1"/>
+<text x="257.512" y="317" font-family="Consolas, 'Liberation Mono', monospace" fill="#102138" font-size="19" font-weight="710" text-anchor="start" letter-spacing="0">4.40</text>
+<text x="30" y="356" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#3c546d" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0">With LFENCE</text>
+<rect x="176" y="340" width="4.12" height="18" rx="2.06" fill="#007ea9" stroke="none" stroke-width="1"/>
+<text x="189.12" y="356" font-family="Consolas, 'Liberation Mono', monospace" fill="#102138" font-size="19" font-weight="710" text-anchor="start" letter-spacing="0">0.25</text>
+<text x="30" y="442" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#3c546d" font-size="17" font-weight="500" text-anchor="start" letter-spacing="0">Source: project website, experimental results</text>
+
+</svg>

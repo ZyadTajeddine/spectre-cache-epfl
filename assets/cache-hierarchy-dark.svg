@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="590" viewBox="0 0 680 590" role="img" aria-labelledby="title desc">
+<title id="title">x86 memory hierarchy</title>
+<desc id="desc">A representative i5-8350U core has separate L1 instruction and data caches, a private L2, and a shared L3. DRAM sits beyond the hierarchy.</desc>
+<rect x="0.5" y="0.5" width="679" height="589" rx="22" fill="#0b1220" stroke="#2a425a" stroke-width="1"/>
+<text x="30" y="42" font-family="Consolas, 'Liberation Mono', monospace" fill="#7dd3fc" font-size="18" font-weight="700" text-anchor="start" letter-spacing="1.2">NATIVE LINUX PLATFORM</text>
+<text x="30" y="84" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#eff6ff" font-size="34" font-weight="730" text-anchor="start" letter-spacing="-0.5">x86 memory hierarchy</text>
+<text x="30" y="115" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#bdccde" font-size="20" font-weight="500" text-anchor="start" letter-spacing="0">Intel Core i5-8350U · Kaby Lake Refresh</text>
+<rect x="30" y="144" width="296" height="224" rx="16" fill="#111f32" stroke="#2a425a" stroke-width="1"/>
+<text x="49" y="180" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#eff6ff" font-size="23" font-weight="710" text-anchor="start" letter-spacing="0">Representative core</text>
+<rect x="48" y="199" width="124" height="63" rx="8" fill="#163c54" stroke="none" stroke-width="1"/>
+<text x="59" y="225" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#7dd3fc" font-size="22" font-weight="720" text-anchor="start" letter-spacing="0">L1i</text>
+<text x="59" y="248" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#bdccde" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0">32 KiB</text>
+<rect x="184" y="199" width="124" height="63" rx="8" fill="#163c54" stroke="none" stroke-width="1"/>
+<text x="195" y="225" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#7dd3fc" font-size="22" font-weight="720" text-anchor="start" letter-spacing="0">L1d</text>
+<text x="195" y="248" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#bdccde" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0">32 KiB</text>
+<path d="M110 262V277H246V262 M178 277V294" fill="none" stroke="#71c7ed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="48" y="294" width="260" height="52" rx="8" fill="#142944" stroke="none" stroke-width="1"/>
+<text x="62" y="327" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#eff6ff" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">L2</text>
+<text x="292" y="327" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#bdccde" font-size="20" font-weight="500" text-anchor="end" letter-spacing="0">256 KiB per core</text>
+<rect x="354" y="144" width="296" height="224" rx="16" fill="#111f32" stroke="#2a425a" stroke-width="1"/>
+<text x="373" y="180" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#eff6ff" font-size="23" font-weight="710" text-anchor="start" letter-spacing="0">Other cores</text>
+<rect x="372" y="199" width="124" height="63" rx="8" fill="#163c54" stroke="none" stroke-width="1"/>
+<text x="383" y="225" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#7dd3fc" font-size="22" font-weight="720" text-anchor="start" letter-spacing="0">L1i</text>
+<text x="383" y="248" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#bdccde" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0">32 KiB</text>
+<rect x="508" y="199" width="124" height="63" rx="8" fill="#163c54" stroke="none" stroke-width="1"/>
+<text x="519" y="225" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#7dd3fc" font-size="22" font-weight="720" text-anchor="start" letter-spacing="0">L1d</text>
+<text x="519" y="248" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#bdccde" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0">32 KiB</text>
+<path d="M434 262V277H570V262 M502 277V294" fill="none" stroke="#71c7ed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="372" y="294" width="260" height="52" rx="8" fill="#142944" stroke="none" stroke-width="1"/>
+<text x="386" y="327" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#eff6ff" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">L2</text>
+<text x="616" y="327" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#bdccde" font-size="20" font-weight="500" text-anchor="end" letter-spacing="0">256 KiB per core</text>
+<path d="M178 368V388H502V368 M340 388V405 M340 469V492" fill="none" stroke="#71c7ed" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="340" cy="388" r="4" fill="#71c7ed" stroke="none" stroke-width="1"/>
+<rect x="30" y="405" width="620" height="64" rx="12" fill="#163c54" stroke="#2a425a" stroke-width="1"/>
+<text x="52" y="446" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#7dd3fc" font-size="24" font-weight="740" text-anchor="start" letter-spacing="0">Shared L3</text>
+<text x="628" y="446" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#eff6ff" font-size="24" font-weight="700" text-anchor="end" letter-spacing="0">6 MiB</text>
+<rect x="30" y="492" width="620" height="56" rx="12" fill="#111f32" stroke="#2a425a" stroke-width="1"/>
+<text x="52" y="528" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#eff6ff" font-size="22" font-weight="720" text-anchor="start" letter-spacing="0">DRAM</text>
+<text x="628" y="528" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#bdccde" font-size="21" font-weight="500" text-anchor="end" letter-spacing="0">Main memory</text>
+<text x="30" y="575" font-family="Inter, 'Segoe UI', system-ui, sans-serif" fill="#bdccde" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0">L1i = instructions  ·  L1d = data</text>
+
+</svg>
